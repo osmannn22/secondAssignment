@@ -1,0 +1,39 @@
+# int
+age = 25
+
+# float
+price = 99.99
+
+# str
+name = "Osman"
+
+# list
+numbers = [1, 2, 3, 4]
+
+# tuple
+coordinates = (10, 20)
+
+# dict
+student = {
+    "name": "Osman",
+    "age": 25
+}
+
+# set
+colors = {"red", "green", "blue"}
+
+# bool
+is_active = True
+
+# NoneType
+data = None
+
+print(age)
+print(price)
+print(name)
+print(numbers)
+print(coordinates)
+print(student)
+print(colors)
+print(is_active)
+print(data)
